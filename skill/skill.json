@@ -1,0 +1,62 @@
+{
+  "name": "aps-review-studio",
+  "version": "1.0.0",
+  "description": "《心理学报》论文写作与审稿技能——基于1,198篇论文+23,913条审稿意见(2017-2026)蒸馏",
+  "author": "APS Review Studio",
+  "homepage": "https://github.com/tibet-tree/aps-review-studio",
+  "language": "zh-CN",
+  "knowledge_base": {
+    "corpus": {
+      "papers": 1198,
+      "reviews": 2312,
+      "total_opinions": 23913,
+      "years": "2017-2026",
+      "journal": "心理学报 (Acta Psychologica Sinica)"
+    },
+    "indices": [
+      "knowledge/index_axes.json",
+      "knowledge/index_severity.json",
+      "knowledge/index_methods.json",
+      "knowledge/index_patterns.json"
+    ],
+    "references": [
+      "skill/references/review-axes.md",
+      "skill/references/writing-guide.md",
+      "skill/references/introduction-hypothesis.md",
+      "skill/references/response-strategies.md",
+      "skill/references/pre-submit-checklist.md"
+    ]
+  },
+  "commands": {
+    "review": {
+      "trigger": ["审稿", "review", "评审这篇", "帮我审稿", "模拟审稿"],
+      "description": "基于13轴体系对论文进行结构化审稿，输出审稿报告",
+      "output": "review_{title}_{date}.md",
+      "behavior": "review_paper"
+    },
+    "write": {
+      "trigger": ["写作", "怎么写", "write", "写作模板", "帮我写", "引言", "假设推导", "讨论", "方法"],
+      "description": "提供章节级写作模板与建议",
+      "output": "write_{section}_{date}.md",
+      "behavior": "writing_guide"
+    },
+    "check": {
+      "trigger": ["投稿前检查", "自检", "check", "检查论文", "查一下", "投稿前"],
+      "description": "投稿前对照13轴高频问题清单逐项自检",
+      "output": "check_{title}_{date}.md",
+      "behavior": "pre_submission_check"
+    },
+    "respond": {
+      "trigger": ["回复审稿", "回应审稿", "response", "respond", "修回", "rebuttal"],
+      "description": "生成审稿意见逐条回复策略",
+      "output": "respond_{title}_{date}.md",
+      "behavior": "review_response"
+    },
+    "analyze": {
+      "trigger": ["分析论文", "拆解范文", "analyze", "论文结构"],
+      "description": "对论文进行7维度深度结构拆解",
+      "output": "analyze_{title}_{date}.md",
+      "behavior": "analyze_paper"
+    }
+  }
+}

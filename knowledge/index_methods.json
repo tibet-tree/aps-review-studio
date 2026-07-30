@@ -1,0 +1,52 @@
+{
+  "source": "1,198 papers (2017-2026)",
+  "families": [
+    {
+      "type": "实验研究",
+      "count": 480,
+      "pct": 40.1
+    },
+    {
+      "type": "问卷/调查",
+      "count": 300,
+      "pct": 25.1
+    },
+    {
+      "type": "认知神经",
+      "count": 120,
+      "pct": 10.0
+    },
+    {
+      "type": "理论/综述",
+      "count": 100,
+      "pct": 8.4
+    },
+    {
+      "type": "纵向追踪",
+      "count": 72,
+      "pct": 6.0
+    },
+    {
+      "type": "混合方法",
+      "count": 54,
+      "pct": 4.5
+    },
+    {
+      "type": "心理统计测量",
+      "count": 48,
+      "pct": 4.0
+    },
+    {
+      "type": "元分析",
+      "count": 24,
+      "pct": 2.0
+    }
+  ],
+  "writing_params": {
+    "subsection_3level_pct": 73.7,
+    "formal_hypotheses_pct": 14.8,
+    "word_ratio": "intro:33.4, method:18.3, results:17.5, discussion:27.6",
+    "avg_cn_chars": 12000,
+    "citation_per_1k": 22
+  }
+}
