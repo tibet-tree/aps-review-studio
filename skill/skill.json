@@ -1,17 +1,48 @@
 {
   "name": "aps-review-studio",
-  "version": "1.0.0",
-  "description": "《心理学报》论文写作与审稿技能——基于1,198篇论文+23,913条审稿意见(2017-2026)蒸馏",
+  "version": "1.1.0",
+  "description": "《心理学报》+《心理科学进展》论文写作与审稿技能——基于两刊2,959篇论文、1,623份审稿、29,908条意见(2017-2026)全量蒸馏",
   "author": "APS Review Studio",
   "homepage": "https://github.com/tibet-tree/aps-review-studio",
   "language": "zh-CN",
   "knowledge_base": {
     "corpus": {
-      "papers": 1198,
-      "reviews": 2312,
-      "total_opinions": 23913,
+      "papers": 2959,
+      "reviews": 1623,
+      "total_opinions": 29908,
+      "opinions_with_response": 28845,
       "years": "2017-2026",
-      "journal": "心理学报 (Acta Psychologica Sinica)"
+      "journals": [
+        "心理学报",
+        "心理科学进展"
+      ]
+    },
+    "axis_distribution": {
+      "5-写作表达与规范": 18.3,
+      "4-假设推导与理论逻辑": 14.8,
+      "1-研究设计与方法": 12.4,
+      "2-统计方法与数据分析": 12.1,
+      "9-结果解读与推论": 10.4,
+      "3-概念定义与测量": 9.5,
+      "7-文献综述完整性": 7.8,
+      "6-理论贡献与创新性": 6.7,
+      "10-图表与可视化": 3.8,
+      "8-样本与统计力": 3.2,
+      "11-可重复性与开放科学": 0.7,
+      "12-伦理与合规": 0.2,
+      "13-论证立场与批判公正性": 0.2
+    },
+    "severity": {
+      "fatal": 45,
+      "fatal_pct": 0.15,
+      "empirical_only_pct": 33.4,
+      "quick_win_pct": 36.8,
+      "quadrants": {
+        "Q1": 3.7,
+        "Q2": 49.2,
+        "Q3": 36.8,
+        "Q4": 10.3
+      }
     },
     "indices": [
       "knowledge/index_axes.json",

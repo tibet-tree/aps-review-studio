@@ -1,52 +1,204 @@
 {
-  "source": "1,198 papers (2017-2026)",
+  "source": "《心理学报》manifest_enhanced.csv 的 research_types 字段 + 《心理科学进展》提取文本（同一分类器）",
+  "scope_note": "两刊合计：心理学报 1,219 篇（1,198 篇有效标注）+ 心理科学进展 1,741 篇（对提取文本套用与心理学报完全相同的 research_types 分类器）。方法家族为多标签按优先级互斥归派。",
+  "mapping_rule": "多标签按优先级归派：元分析 > 心理统计测量 > 认知神经 > 理论/综述 > 纵向追踪 > 混合方法（含二手数据）> 问卷/调查 > 实验研究 > 其他/未分类",
+  "total_papers": 2960,
+  "corpus_papers_txt": 2959,
+  "total_papers_note": "total_papers=1,219（心理学报元数据/PDF 条数，含 2 篇 PDF 损坏）+1,741（心理科学进展 TXT）；两刊论文全文为 2,959 篇",
+  "classified_papers": 2939,
+  "by_journal": {
+    "心理学报": {
+      "papers": 1219,
+      "classified": 1198,
+      "unclassified": 21
+    },
+    "心理科学进展": {
+      "papers": 1741,
+      "classified": 1741,
+      "unclassified": 0
+    }
+  },
   "families": [
     {
       "type": "实验研究",
-      "count": 480,
-      "pct": 40.1
+      "count": 265,
+      "pct": 9.02
     },
     {
       "type": "问卷/调查",
-      "count": 300,
-      "pct": 25.1
+      "count": 181,
+      "pct": 6.16
     },
     {
       "type": "认知神经",
-      "count": 120,
-      "pct": 10.0
+      "count": 466,
+      "pct": 15.86
     },
     {
       "type": "理论/综述",
-      "count": 100,
-      "pct": 8.4
+      "count": 508,
+      "pct": 17.28
     },
     {
       "type": "纵向追踪",
-      "count": 72,
-      "pct": 6.0
+      "count": 208,
+      "pct": 7.08
     },
     {
       "type": "混合方法",
-      "count": 54,
-      "pct": 4.5
+      "count": 21,
+      "pct": 0.71
     },
     {
       "type": "心理统计测量",
-      "count": 48,
-      "pct": 4.0
+      "count": 359,
+      "pct": 12.22
     },
     {
       "type": "元分析",
-      "count": 24,
-      "pct": 2.0
+      "count": 346,
+      "pct": 11.77
+    },
+    {
+      "type": "其他/未分类",
+      "count": 585,
+      "pct": 19.9
     }
   ],
+  "families_acta": [
+    {
+      "type": "实验研究",
+      "count": 172,
+      "pct": 14.36
+    },
+    {
+      "type": "问卷/调查",
+      "count": 107,
+      "pct": 8.93
+    },
+    {
+      "type": "认知神经",
+      "count": 214,
+      "pct": 17.86
+    },
+    {
+      "type": "理论/综述",
+      "count": 88,
+      "pct": 7.35
+    },
+    {
+      "type": "纵向追踪",
+      "count": 114,
+      "pct": 9.52
+    },
+    {
+      "type": "混合方法",
+      "count": 14,
+      "pct": 1.17
+    },
+    {
+      "type": "心理统计测量",
+      "count": 134,
+      "pct": 11.19
+    },
+    {
+      "type": "元分析",
+      "count": 110,
+      "pct": 9.18
+    },
+    {
+      "type": "其他/未分类",
+      "count": 245,
+      "pct": 20.45
+    }
+  ],
+  "families_jinzhan": [
+    {
+      "type": "实验研究",
+      "count": 93,
+      "pct": 5.34
+    },
+    {
+      "type": "问卷/调查",
+      "count": 74,
+      "pct": 4.25
+    },
+    {
+      "type": "认知神经",
+      "count": 252,
+      "pct": 14.47
+    },
+    {
+      "type": "理论/综述",
+      "count": 420,
+      "pct": 24.12
+    },
+    {
+      "type": "纵向追踪",
+      "count": 94,
+      "pct": 5.4
+    },
+    {
+      "type": "混合方法",
+      "count": 7,
+      "pct": 0.4
+    },
+    {
+      "type": "心理统计测量",
+      "count": 225,
+      "pct": 12.92
+    },
+    {
+      "type": "元分析",
+      "count": 236,
+      "pct": 13.56
+    },
+    {
+      "type": "其他/未分类",
+      "count": 340,
+      "pct": 19.53
+    }
+  ],
+  "label_counts": {
+    "问卷": 862,
+    "理论综述": 827,
+    "实验": 791,
+    "其他": 585,
+    "认知神经": 579,
+    "纵向追踪": 499,
+    "心理统计测量": 436,
+    "元分析": 346,
+    "二手数据": 66
+  },
+  "label_counts_acta": {
+    "实验": 411,
+    "问卷": 347,
+    "认知神经": 254,
+    "其他": 245,
+    "纵向追踪": 220,
+    "心理统计测量": 154,
+    "理论综述": 145,
+    "元分析": 110,
+    "二手数据": 31
+  },
+  "label_counts_jinzhan": {
+    "理论综述": 682,
+    "问卷": 515,
+    "实验": 380,
+    "其他": 340,
+    "认知神经": 325,
+    "心理统计测量": 282,
+    "纵向追踪": 279,
+    "元分析": 236,
+    "二手数据": 35
+  },
   "writing_params": {
-    "subsection_3level_pct": 73.7,
-    "formal_hypotheses_pct": 14.8,
-    "word_ratio": "intro:33.4, method:18.3, results:17.5, discussion:27.6",
-    "avg_cn_chars": 12000,
-    "citation_per_1k": 22
+    "source": "两刊写作参数（心理学报 1,216 篇 + 心理科学进展 1,741 篇）",
+    "papers": 2957,
+    "avg_cn_chars": 12097.9,
+    "citation_per_1k": 17.6,
+    "hypotheses_reported_pct": 9.0,
+    "subsection_3level_pct": 59.5,
+    "note": "hypotheses_reported_pct=hypotheses>0 的论文占比；subsection_3level_pct=子节深度>=3 的论文占比"
   }
 }

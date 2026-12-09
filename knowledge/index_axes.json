@@ -1,141 +1,358 @@
 {
-  "source": "2,312 classified review opinions (2017-2026)",
-  "total": 2312,
+  "source": "两刊全量 29,908 条审稿意见的 13 轴分类（2017-2026）",
+  "corpus": {
+    "papers": 2959,
+    "reviews": 1623,
+    "total_opinions": 29908,
+    "journals": [
+      "心理学报",
+      "心理科学进展"
+    ]
+  },
+  "total": 29908,
+  "by_journal": {
+    "心理学报": 24737,
+    "心理科学进展": 5171
+  },
   "axes": [
-    {
-      "id": 5,
-      "name": "写作表达与规范",
-      "primary": 651,
-      "pct": 28.2,
-      "severity": "minor",
-      "fix": "easy"
-    },
     {
       "id": 1,
       "name": "研究设计与方法",
-      "primary": 305,
-      "pct": 13.2,
+      "primary": 3698,
+      "pct": 12.36,
+      "acta": 3652,
+      "acta_pct": 14.76,
+      "jinzhan": 46,
+      "jinzhan_pct": 0.89,
       "severity": "major",
       "fix": "hardest",
-      "empirical_only": true
-    },
-    {
-      "id": 4,
-      "name": "假设推导与理论逻辑",
-      "primary": 280,
-      "pct": 12.1,
-      "severity": "major",
-      "fix": "very_hard"
+      "fix_level": 5,
+      "fatal": 15,
+      "high_confidence": 3375,
+      "high_confidence_pct": 91.27,
+      "empirical_only": 3664,
+      "empirical_only_pct": 99.08
     },
     {
       "id": 2,
       "name": "统计方法与数据分析",
-      "primary": 275,
-      "pct": 11.9,
+      "primary": 3613,
+      "pct": 12.08,
+      "acta": 3287,
+      "acta_pct": 13.29,
+      "jinzhan": 326,
+      "jinzhan_pct": 6.3,
       "severity": "major",
       "fix": "hard",
-      "empirical_only": true
+      "fix_level": 3,
+      "fatal": 4,
+      "high_confidence": 3321,
+      "high_confidence_pct": 91.92,
+      "empirical_only": 3480,
+      "empirical_only_pct": 96.32
     },
     {
       "id": 3,
       "name": "概念定义与测量",
-      "primary": 228,
-      "pct": 9.9,
+      "primary": 2846,
+      "pct": 9.52,
+      "acta": 2128,
+      "acta_pct": 8.6,
+      "jinzhan": 718,
+      "jinzhan_pct": 13.89,
       "severity": "major",
-      "fix": "hard"
+      "fix": "hard",
+      "fix_level": 3,
+      "fatal": 1,
+      "high_confidence": 2701,
+      "high_confidence_pct": 94.91,
+      "empirical_only": 424,
+      "empirical_only_pct": 14.9
     },
     {
-      "id": 9,
-      "name": "结果解读与推论",
-      "primary": 198,
-      "pct": 8.6,
-      "severity": "minor_major",
-      "fix": "medium"
+      "id": 4,
+      "name": "假设推导与理论逻辑",
+      "primary": 4438,
+      "pct": 14.84,
+      "acta": 3425,
+      "acta_pct": 13.85,
+      "jinzhan": 1013,
+      "jinzhan_pct": 19.59,
+      "severity": "major",
+      "fix": "very_hard",
+      "fix_level": 4,
+      "fatal": 3,
+      "high_confidence": 3933,
+      "high_confidence_pct": 88.62,
+      "empirical_only": 89,
+      "empirical_only_pct": 2.01
     },
     {
-      "id": 10,
-      "name": "图表与可视化",
-      "primary": 122,
-      "pct": 5.3,
+      "id": 5,
+      "name": "写作表达与规范",
+      "primary": 5460,
+      "pct": 18.26,
+      "acta": 4339,
+      "acta_pct": 17.54,
+      "jinzhan": 1121,
+      "jinzhan_pct": 21.68,
       "severity": "minor",
-      "fix": "easy"
+      "fix": "easy",
+      "fix_level": 1,
+      "fatal": 4,
+      "high_confidence": 4884,
+      "high_confidence_pct": 89.45,
+      "empirical_only": 10,
+      "empirical_only_pct": 0.18
     },
     {
       "id": 6,
       "name": "理论贡献与创新性",
-      "primary": 105,
-      "pct": 4.6,
+      "primary": 1990,
+      "pct": 6.65,
+      "acta": 1575,
+      "acta_pct": 6.37,
+      "jinzhan": 415,
+      "jinzhan_pct": 8.03,
       "severity": "minor_major",
-      "fix": "very_hard"
+      "fix": "very_hard",
+      "fix_level": 4,
+      "fatal": 1,
+      "high_confidence": 1531,
+      "high_confidence_pct": 76.93,
+      "empirical_only": 8,
+      "empirical_only_pct": 0.4
     },
     {
       "id": 7,
       "name": "文献综述完整性",
-      "primary": 79,
-      "pct": 3.4,
+      "primary": 2345,
+      "pct": 7.84,
+      "acta": 1434,
+      "acta_pct": 5.8,
+      "jinzhan": 911,
+      "jinzhan_pct": 17.62,
       "severity": "minor",
-      "fix": "medium"
+      "fix": "medium",
+      "fix_level": 2,
+      "fatal": 4,
+      "high_confidence": 2081,
+      "high_confidence_pct": 88.74,
+      "empirical_only": 16,
+      "empirical_only_pct": 0.68
     },
     {
       "id": 8,
       "name": "样本与统计力",
-      "primary": 42,
-      "pct": 1.8,
+      "primary": 962,
+      "pct": 3.22,
+      "acta": 936,
+      "acta_pct": 3.78,
+      "jinzhan": 26,
+      "jinzhan_pct": 0.5,
       "severity": "minor_major",
       "fix": "hard",
-      "empirical_only": true
+      "fix_level": 3,
+      "fatal": 2,
+      "high_confidence": 917,
+      "high_confidence_pct": 95.32,
+      "empirical_only": 960,
+      "empirical_only_pct": 99.79
+    },
+    {
+      "id": 9,
+      "name": "结果解读与推论",
+      "primary": 3103,
+      "pct": 10.38,
+      "acta": 2834,
+      "acta_pct": 11.46,
+      "jinzhan": 269,
+      "jinzhan_pct": 5.2,
+      "severity": "minor_major",
+      "fix": "medium",
+      "fix_level": 2,
+      "fatal": 9,
+      "high_confidence": 2742,
+      "high_confidence_pct": 88.37,
+      "empirical_only": 1225,
+      "empirical_only_pct": 39.48
+    },
+    {
+      "id": 10,
+      "name": "图表与可视化",
+      "primary": 1128,
+      "pct": 3.77,
+      "acta": 901,
+      "acta_pct": 3.64,
+      "jinzhan": 227,
+      "jinzhan_pct": 4.39,
+      "severity": "minor",
+      "fix": "easy",
+      "fix_level": 1,
+      "fatal": 1,
+      "high_confidence": 1066,
+      "high_confidence_pct": 94.5,
+      "empirical_only": 33,
+      "empirical_only_pct": 2.93
     },
     {
       "id": 11,
       "name": "可重复性与开放科学",
-      "primary": 16,
-      "pct": 0.7,
+      "primary": 201,
+      "pct": 0.67,
+      "acta": 148,
+      "acta_pct": 0.6,
+      "jinzhan": 53,
+      "jinzhan_pct": 1.02,
       "severity": "minor",
-      "fix": "easy"
+      "fix": "easy",
+      "fix_level": 1,
+      "fatal": 1,
+      "high_confidence": 172,
+      "high_confidence_pct": 85.57,
+      "empirical_only": 57,
+      "empirical_only_pct": 28.36
     },
     {
       "id": 12,
       "name": "伦理与合规",
-      "primary": 12,
-      "pct": 0.5,
+      "primary": 63,
+      "pct": 0.21,
+      "acta": 49,
+      "acta_pct": 0.2,
+      "jinzhan": 14,
+      "jinzhan_pct": 0.27,
       "severity": "major",
-      "fix": "hard"
+      "fix": "hard",
+      "fix_level": 3,
+      "fatal": 0,
+      "high_confidence": 57,
+      "high_confidence_pct": 90.48,
+      "empirical_only": 13,
+      "empirical_only_pct": 20.63
     },
     {
       "id": 13,
       "name": "论证立场与批判公正性",
-      "primary": 8,
-      "pct": 0.3,
+      "primary": 61,
+      "pct": 0.2,
+      "acta": 29,
+      "acta_pct": 0.12,
+      "jinzhan": 32,
+      "jinzhan_pct": 0.62,
       "severity": "major",
-      "fix": "medium"
+      "fix": "medium",
+      "fix_level": 2,
+      "fatal": 0,
+      "high_confidence": 57,
+      "high_confidence_pct": 93.44,
+      "empirical_only": 1,
+      "empirical_only_pct": 1.64
     }
   ],
+  "confidence": {
+    "1": 165,
+    "2": 123,
+    "3": 2783,
+    "4": 21473,
+    "5": 5364
+  },
+  "confidence_pct": {
+    "1": 0.55,
+    "2": 0.41,
+    "3": 9.31,
+    "4": 71.8,
+    "5": 17.94
+  },
+  "empirical_only": {
+    "count": 9980,
+    "pct": 33.37
+  },
   "fatal": {
-    "count": 73,
-    "pct": 1.9
+    "count": 45,
+    "pct": 0.15,
+    "by_axis": {
+      "1-研究设计与方法": 15,
+      "2-统计方法与数据分析": 4,
+      "3-概念定义与测量": 1,
+      "4-假设推导与理论逻辑": 3,
+      "5-写作表达与规范": 4,
+      "6-理论贡献与创新性": 1,
+      "7-文献综述完整性": 4,
+      "8-样本与统计力": 2,
+      "9-结果解读与推论": 9,
+      "10-图表与可视化": 1,
+      "11-可重复性与开放科学": 1,
+      "12-伦理与合规": 0,
+      "13-论证立场与批判公正性": 0
+    }
   },
   "quadrants": {
-    "Q1": 15.9,
-    "Q2": 42.1,
-    "Q3": 40.1,
-    "Q4": 1.9
+    "Q1": {
+      "count": 1109,
+      "pct": 3.71
+    },
+    "Q2": {
+      "count": 14726,
+      "pct": 49.24
+    },
+    "Q3": {
+      "count": 11002,
+      "pct": 36.79
+    },
+    "Q4": {
+      "count": 3071,
+      "pct": 10.27
+    }
   },
-  "cooccurrence": [
-    [
-      "写作规范-概念定义",
-      210
-    ],
-    [
-      "写作规范-理论逻辑",
-      189
-    ],
-    [
-      "概念定义-研究设计",
-      164
-    ],
-    [
-      "统计方法-研究设计",
-      161
-    ]
+  "cooccurrence_top": [
+    {
+      "pair": "4-假设推导与理论逻辑 <-> 7-文献综述完整性",
+      "count": 1670
+    },
+    {
+      "pair": "4-假设推导与理论逻辑 <-> 6-理论贡献与创新性",
+      "count": 998
+    },
+    {
+      "pair": "3-概念定义与测量 <-> 5-写作表达与规范",
+      "count": 993
+    },
+    {
+      "pair": "4-假设推导与理论逻辑 <-> 9-结果解读与推论",
+      "count": 914
+    },
+    {
+      "pair": "2-统计方法与数据分析 <-> 9-结果解读与推论",
+      "count": 880
+    },
+    {
+      "pair": "3-概念定义与测量 <-> 4-假设推导与理论逻辑",
+      "count": 858
+    },
+    {
+      "pair": "4-假设推导与理论逻辑 <-> 5-写作表达与规范",
+      "count": 785
+    },
+    {
+      "pair": "1-研究设计与方法 <-> 2-统计方法与数据分析",
+      "count": 772
+    },
+    {
+      "pair": "1-研究设计与方法 <-> 3-概念定义与测量",
+      "count": 771
+    },
+    {
+      "pair": "1-研究设计与方法 <-> 9-结果解读与推论",
+      "count": 759
+    },
+    {
+      "pair": "5-写作表达与规范 <-> 7-文献综述完整性",
+      "count": 727
+    },
+    {
+      "pair": "5-写作表达与规范 <-> 9-结果解读与推论",
+      "count": 540
+    }
   ]
 }
